@@ -19,3 +19,4 @@ https://raw.githubusercontent.com/weihyo/images/main/<repository>/<asset>.png
 ## Repositories
 
 - [mdlive.nvim](https://github.com/weihyo/mdlive.nvim): `mdlive.nvim/`
+- [ropy](https://github.com/weihyo/ropy): `ropy/`
